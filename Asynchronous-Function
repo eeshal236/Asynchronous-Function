@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Asyncronous-Function in JS</h1>
+
+        <p id="demo"></p>
+
+        <script>
+            async function divide(a,b){
+                let response=await a/b
+                display(response)
+            }
+            function display(some){
+                document.getElementById("demo").innerHTML=some;
+            }
+
+            divide(874,2)
+        </script>
+    </body>
+</html>
